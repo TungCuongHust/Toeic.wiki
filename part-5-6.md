@@ -30,6 +30,43 @@ Tỉ lệ
 - caution: sự cảnh báo
 - resident: cư dân
 - water tap: vòi nước
+- inhibit: gây trở ngại
+- advancement: sự thăng tiến
+- lack (n,v): thiếu
+- equality: so sánh bằng
+- comparative: so sánh hơn
+- superlative: so sánh nhất
+- gerund: danh động từ
+- complement: bổ ngữ
+- relarive pronoun: đại từ quan hệ
+- inversion: đảo ngữ
+- continue with: tiếp tục ~
+- recession (n): thời kỳ suy thoái kinh tế
+- corporation: tập đoàn, công ty kinh doanh
+- economic resesstion: suy thoái kinh tế
+- recruitment: sự tuyển dụng
+- specialize in: chuyên về (lĩnh vực nào đó)
+- specialist (n)L chuyên viên
+- cordially: thân, thân mật
+- outgoing: sắp thôi việc, sắp nghỉ việc.
+- launch: đi vào hoạt động
+- expectant: mong đợi
+- dramatic increase: sự gia tăng đột ngột
+- incomparable: có một không ai
+- tailor: làm cho phù hợp (với mục đích, yêu cầu)
+- competitive: cạnh tranh
+- interfere with: gây trở ngại
+- interfere in: xen vào
+- conserve: bảo tồn
+- retain: duy trì
+- disturb: gây phiền toái
+- prohibit: ngăn cấp, không đươc phép
+- adopt: thực hiện
+- disposal: sự vứt bỏ
+- radioactive: Phóng xạ
+- fundamental: thiết yếu, cơ bản
+- imitation (n): sự bắt chước, sự mô phỏng
+- alternative (n): Sự vật thay thế
 ### Ngữ pháp
 - N of N
 - Từ hạn định + trạng từ + tính từ + danh từ + danh từ chính
