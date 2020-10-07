@@ -67,6 +67,11 @@ Tỉ lệ
 - fundamental: thiết yếu, cơ bản
 - imitation (n): sự bắt chước, sự mô phỏng
 - alternative (n): Sự vật thay thế
+- decoration (n) /ˌdek.ərˈeɪ.ʃən/: Trang trí
+- entry (n)  /ˈen.tri/: Bài dự thi
+- attorney (n) /əˈtɝː.ni/: Luật sư
+- firm (n) /fɝːm/: công ty
+- 
 ### Ngữ pháp
 - N of N
 - Từ hạn định + trạng từ + tính từ + danh từ + danh từ chính
